@@ -1,4 +1,4 @@
 Welcome to the habij-backend wiki!
 
-- [API Endpoints](api)
+- [API Endpoints](API-Endpoints)
 - [Database Models](database)
